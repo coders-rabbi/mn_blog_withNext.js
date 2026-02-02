@@ -5,11 +5,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "json-server": "json-server --watch db.json --port 5000",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
     "daisyui": "^5.5.16",
+    "json-server": "^1.0.0-beta.5",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
