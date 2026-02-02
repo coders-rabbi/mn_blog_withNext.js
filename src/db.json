@@ -1,0 +1,104 @@
+{
+    "blogs": [
+        {
+            "id": "1",
+            "title": "Getting Started with MERN Stack",
+            "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97",
+            "description": "This blog explains the fundamentals of the MERN Stack including MongoDB, Express, React, and Node.js. It is designed for beginners who want to understand how full-stack JavaScript development works in real-world applications.",
+            "like": 120,
+            "publishDate": "2025-01-10",
+            "authorEmail": "rabbi.dev@gmail.com",
+            "authorName": "Rabbi Mia"
+        },
+        {
+            "id": "2",
+            "title": "Understanding React Hooks Easily",
+            "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+            "description": "React Hooks simplify state management and lifecycle handling in functional components. This article explains useState, useEffect, and custom hooks using easy examples that help developers write cleaner and more maintainable React code.",
+            "like": 98,
+            "publishDate": "2025-01-15",
+            "authorEmail": "react.master@gmail.com",
+            "authorName": "Arafat Hossain"
+        },
+        {
+            "id": "3",
+            "title": "Why Next.js is Perfect for SEO",
+            "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+            "description": "Next.js provides powerful features like Server-Side Rendering, Static Site Generation, and Incremental Static Regeneration. This blog explains how these features improve SEO, performance, and user experience for modern web applications.",
+            "like": 145,
+            "publishDate": "2025-01-20",
+            "authorEmail": "nextjs.pro@gmail.com",
+            "authorName": "Sabbir Ahmed"
+        },
+        {
+            "id": "4",
+            "title": "MongoDB Schema Design Best Practices",
+            "image": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72",
+            "description": "Designing an efficient MongoDB schema is critical for scalability and performance. This article discusses embedding, referencing, indexing, and data modeling strategies that help developers build optimized and production-ready databases.",
+            "like": 87,
+            "publishDate": "2025-01-22",
+            "authorEmail": "db.expert@gmail.com",
+            "authorName": "Nafisa Rahman"
+        },
+        {
+            "id": "5",
+            "title": "Express.js Middleware Explained",
+            "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+            "description": "Middleware in Express.js plays a crucial role in handling requests and responses. This blog explains how middleware works, common use cases, and how developers can create custom middleware for authentication and logging.",
+            "like": 110,
+            "publishDate": "2025-01-25",
+            "authorEmail": "express.dev@gmail.com",
+            "authorName": "Tanvir Islam"
+        },
+        {
+            "id": "6",
+            "title": "Authentication with JWT in Node.js",
+            "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+            "description": "JWT authentication is widely used in modern web applications. This post explains how JSON Web Tokens work, how to implement them in Node.js, and best practices for securing APIs and user data.",
+            "like": 160,
+            "publishDate": "2025-01-28",
+            "authorEmail": "security.node@gmail.com",
+            "authorName": "Hasan Mahmud"
+        },
+        {
+            "id": "7",
+            "title": "Client vs Server Components in Next.js",
+            "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713",
+            "description": "Next.js introduces client and server components to improve performance and flexibility. This article clearly explains the differences, use cases, and best practices for choosing the right component type in projects.",
+            "like": 132,
+            "publishDate": "2025-02-01",
+            "authorEmail": "next.learn@gmail.com",
+            "authorName": "Rabbi Mia"
+        },
+        {
+            "id": "8",
+            "title": "RTK Query vs TanStack Query",
+            "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c",
+            "description": "State management and data fetching are essential in React applications. This blog compares RTK Query and TanStack Query, highlighting their features, differences, and when developers should choose one over the other.",
+            "like": 175,
+            "publishDate": "2025-02-03",
+            "authorEmail": "state.manager@gmail.com",
+            "authorName": "Imran Khan"
+        },
+        {
+            "id": "9",
+            "title": "Building a Blog App with Next.js",
+            "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd",
+            "description": "This step-by-step guide shows how to build a complete blog application using Next.js, MongoDB, and modern best practices. It covers routing, data fetching, SEO optimization, and deployment strategies.",
+            "like": 190,
+            "publishDate": "2025-02-05",
+            "authorEmail": "fullstack.dev@gmail.com",
+            "authorName": "Fahim Rahman"
+        },
+        {
+            "id": "10",
+            "title": "Common Mistakes Junior Developers Make",
+            "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+            "description": "Junior developers often struggle with bad coding habits and poor project structure. This blog highlights common mistakes, explains why they happen, and provides practical advice to improve coding skills and professional growth.",
+            "like": 210,
+            "publishDate": "2025-02-08",
+            "authorEmail": "mentor.dev@gmail.com",
+            "authorName": "Shakib Al Hasan"
+        }
+    ]
+}
